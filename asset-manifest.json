@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/ClinicaVitalis/static/css/main.1a34e0fc.css",
+    "main.js": "/ClinicaVitalis/static/js/main.abe12140.js",
+    "static/js/453.ffe4eda3.chunk.js": "/ClinicaVitalis/static/js/453.ffe4eda3.chunk.js",
+    "static/media/background.png": "/ClinicaVitalis/static/media/background.48d17d199dd127dc93d0.png",
+    "static/media/mascote.png": "/ClinicaVitalis/static/media/mascote.62183035d2e3e030a925.png",
+    "static/media/pipe-bottom.png": "/ClinicaVitalis/static/media/pipe-bottom.247dee9c0bb1ce1c9e34.png",
+    "static/media/pipe-top.png": "/ClinicaVitalis/static/media/pipe-top.5b80631061cc10ae9471.png",
+    "static/media/bgLandingPage.png": "/ClinicaVitalis/static/media/bgLandingPage.d558ca6fc3cf1addce26.png",
+    "static/media/logoPassword.svg": "/ClinicaVitalis/static/media/logoPassword.60c1ec38d55982950cb9050299b3b471.svg",
+    "index.html": "/ClinicaVitalis/index.html",
+    "static/media/iconePequeno.svg": "/ClinicaVitalis/static/media/iconePequeno.0ca6cf771f02db731c5b8363c105823b.svg",
+    "main.1a34e0fc.css.map": "/ClinicaVitalis/static/css/main.1a34e0fc.css.map",
+    "main.abe12140.js.map": "/ClinicaVitalis/static/js/main.abe12140.js.map",
+    "453.ffe4eda3.chunk.js.map": "/ClinicaVitalis/static/js/453.ffe4eda3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1a34e0fc.css",
+    "static/js/main.abe12140.js"
+  ]
+}
